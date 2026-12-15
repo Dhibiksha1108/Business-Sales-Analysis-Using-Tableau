@@ -1,0 +1,101 @@
+Order ID,Order Date,Customer ID,Customer Name,City,Region,Product,Category,Quantity,Unit Price,Sales,Profit
+ORD0071,2026-01-23,C001,Aarav Sharma,Chennai,South,Headphones,Electronics,4,1800,6840.0,1440.0
+ORD0023,2026-01-25,C003,Rohan Patel,Mumbai,West,Backpack,Accessories,4,1600,6400.0,1600.0
+ORD0018,2026-02-03,C001,Aarav Sharma,Chennai,South,Notebook Pack,Stationery,4,250,950.0,270.0
+ORD0011,2026-02-05,C005,Kabir Singh,Delhi,North,Monitor,Electronics,3,14000,42000.0,7800.0
+ORD0062,2026-02-07,C003,Rohan Patel,Mumbai,West,Desk,Furniture,4,9000,34200.0,5400.0
+ORD0063,2026-02-07,C001,Aarav Sharma,Chennai,South,Water Bottle,Accessories,5,500,2500.0,650.0
+ORD0050,2026-02-17,C002,Meera Iyer,Coimbatore,South,Laptop,Electronics,5,55000,275000.0,45000.0
+ORD0097,2026-02-17,C002,Meera Iyer,Coimbatore,South,Desk,Furniture,5,9000,42750.0,6750.0
+ORD0044,2026-02-19,C008,Sara Khan,Hyderabad,South,Pen Set,Stationery,2,150,300.0,90.0
+ORD0067,2026-02-23,C009,Arjun Gupta,Pune,West,Laptop,Electronics,5,55000,261250.0,31250.0
+ORD0080,2026-02-25,C007,Ishaan Das,Kolkata,East,Office Chair,Furniture,3,6500,19500.0,4200.0
+ORD0073,2026-02-27,C008,Sara Khan,Hyderabad,South,Backpack,Accessories,4,1600,6400.0,1600.0
+ORD0090,2026-03-05,C007,Ishaan Das,Kolkata,East,Headphones,Electronics,3,1800,5130.0,1080.0
+ORD0075,2026-03-07,C010,Nila Thomas,Jaipur,North,Backpack,Accessories,2,1600,2880.0,480.0
+ORD0064,2026-03-09,C009,Arjun Gupta,Pune,West,Office Chair,Furniture,5,6500,30875.0,5375.0
+ORD0020,2026-03-13,C007,Ishaan Das,Kolkata,East,Water Bottle,Accessories,2,500,950.0,210.0
+ORD0098,2026-03-17,C004,Ananya Rao,Bengaluru,South,Desk,Furniture,2,9000,18000.0,3600.0
+ORD0072,2026-03-24,C001,Aarav Sharma,Chennai,South,Notebook Pack,Stationery,2,250,475.0,135.0
+ORD0078,2026-03-25,C007,Ishaan Das,Kolkata,East,Monitor,Electronics,2,14000,28000.0,5200.0
+ORD0096,2026-03-28,C008,Sara Khan,Hyderabad,South,Water Bottle,Accessories,2,500,900.0,160.0
+ORD0085,2026-04-02,C006,Diya Nair,Kochi,South,Laptop,Electronics,1,55000,52250.0,6250.0
+ORD0057,2026-04-06,C009,Arjun Gupta,Pune,West,Keyboard,Electronics,1,1200,1200.0,300.0
+ORD0054,2026-04-08,C007,Ishaan Das,Kolkata,East,Backpack,Accessories,4,1600,6400.0,1600.0
+ORD0092,2026-04-09,C007,Ishaan Das,Kolkata,East,Desk,Furniture,5,9000,45000.0,9000.0
+ORD0081,2026-04-13,C007,Ishaan Das,Kolkata,East,Laptop,Electronics,4,55000,220000.0,36000.0
+ORD0014,2026-04-18,C006,Diya Nair,Kochi,South,Keyboard,Electronics,3,1200,3420.0,720.0
+ORD0094,2026-04-18,C009,Arjun Gupta,Pune,West,Laptop,Electronics,3,55000,156750.0,18750.0
+ORD0003,2026-04-22,C007,Ishaan Das,Kolkata,East,Laptop,Electronics,1,55000,55000.0,9000.0
+ORD0022,2026-04-23,C007,Ishaan Das,Kolkata,East,Monitor,Electronics,4,14000,53200.0,7600.0
+ORD0001,2026-04-25,C002,Meera Iyer,Coimbatore,South,Laptop,Electronics,3,55000,165000.0,27000.0
+ORD0082,2026-04-25,C008,Sara Khan,Hyderabad,South,Notebook Pack,Stationery,3,250,750.0,240.0
+ORD0038,2026-04-26,C009,Arjun Gupta,Pune,West,Water Bottle,Accessories,1,500,500.0,130.0
+ORD0017,2026-04-28,C009,Arjun Gupta,Pune,West,Office Chair,Furniture,3,6500,19500.0,4200.0
+ORD0040,2026-04-28,C004,Ananya Rao,Bengaluru,South,Laptop,Electronics,1,55000,55000.0,9000.0
+ORD0012,2026-04-30,C001,Aarav Sharma,Chennai,South,Office Chair,Furniture,3,6500,19500.0,4200.0
+ORD0043,2026-05-05,C003,Rohan Patel,Mumbai,West,Monitor,Electronics,5,14000,63000.0,6000.0
+ORD0070,2026-05-09,C004,Ananya Rao,Bengaluru,South,Desk,Furniture,5,9000,40500.0,4500.0
+ORD0088,2026-05-11,C009,Arjun Gupta,Pune,West,Headphones,Electronics,4,1800,7200.0,1800.0
+ORD0060,2026-05-14,C002,Meera Iyer,Coimbatore,South,Pen Set,Stationery,5,150,712.5,187.5
+ORD0035,2026-05-16,C003,Rohan Patel,Mumbai,West,Keyboard,Electronics,4,1200,4800.0,1200.0
+ORD0016,2026-05-19,C004,Ananya Rao,Bengaluru,South,Keyboard,Electronics,4,1200,4320.0,720.0
+ORD0048,2026-05-23,C008,Sara Khan,Hyderabad,South,Keyboard,Electronics,4,1200,4800.0,1200.0
+ORD0083,2026-05-23,C001,Aarav Sharma,Chennai,South,Office Chair,Furniture,4,6500,24700.0,4300.0
+ORD0065,2026-05-26,C006,Diya Nair,Kochi,South,Headphones,Electronics,2,1800,3420.0,720.0
+ORD0053,2026-05-27,C001,Aarav Sharma,Chennai,South,Pen Set,Stationery,3,150,405.0,90.0
+ORD0055,2026-06-10,C005,Kabir Singh,Delhi,North,Office Chair,Furniture,1,6500,6500.0,1400.0
+ORD0091,2026-06-17,C005,Kabir Singh,Delhi,North,Backpack,Accessories,3,1600,4320.0,720.0
+ORD0079,2026-06-20,C003,Rohan Patel,Mumbai,West,Pen Set,Stationery,1,150,150.0,45.0
+ORD0007,2026-06-22,C006,Diya Nair,Kochi,South,Desk,Furniture,2,9000,18000.0,3600.0
+ORD0046,2026-06-23,C001,Aarav Sharma,Chennai,South,Headphones,Electronics,1,1800,1620.0,270.0
+ORD0069,2026-06-25,C003,Rohan Patel,Mumbai,West,Desk,Furniture,3,9000,27000.0,5400.0
+ORD0008,2026-07-03,C002,Meera Iyer,Coimbatore,South,Headphones,Electronics,4,1800,7200.0,1800.0
+ORD0076,2026-07-03,C001,Aarav Sharma,Chennai,South,Desk,Furniture,3,9000,27000.0,5400.0
+ORD0032,2026-07-05,C006,Diya Nair,Kochi,South,Water Bottle,Accessories,1,500,500.0,130.0
+ORD0089,2026-07-06,C001,Aarav Sharma,Chennai,South,Pen Set,Stationery,1,150,150.0,45.0
+ORD0074,2026-07-09,C002,Meera Iyer,Coimbatore,South,Keyboard,Electronics,5,1200,6000.0,1500.0
+ORD0030,2026-07-11,C009,Arjun Gupta,Pune,West,Monitor,Electronics,2,14000,28000.0,5200.0
+ORD0052,2026-07-14,C004,Ananya Rao,Bengaluru,South,Pen Set,Stationery,1,150,150.0,45.0
+ORD0100,2026-07-16,C002,Meera Iyer,Coimbatore,South,Water Bottle,Accessories,4,500,2000.0,520.0
+ORD0061,2026-07-22,C004,Ananya Rao,Bengaluru,South,Notebook Pack,Stationery,2,250,475.0,135.0
+ORD0058,2026-07-26,C002,Meera Iyer,Coimbatore,South,Monitor,Electronics,1,14000,14000.0,2600.0
+ORD0093,2026-07-27,C007,Ishaan Das,Kolkata,East,Pen Set,Stationery,2,150,285.0,75.0
+ORD0006,2026-08-05,C010,Nila Thomas,Jaipur,North,Desk,Furniture,1,9000,9000.0,1800.0
+ORD0027,2026-08-11,C005,Kabir Singh,Delhi,North,Notebook Pack,Stationery,1,250,237.5,67.5
+ORD0037,2026-08-13,C004,Ananya Rao,Bengaluru,South,Desk,Furniture,4,9000,34200.0,5400.0
+ORD0005,2026-08-18,C004,Ananya Rao,Bengaluru,South,Backpack,Accessories,4,1600,6400.0,1600.0
+ORD0009,2026-08-24,C006,Diya Nair,Kochi,South,Monitor,Electronics,3,14000,42000.0,7800.0
+ORD0095,2026-08-27,C007,Ishaan Das,Kolkata,East,Monitor,Electronics,5,14000,66500.0,9500.0
+ORD0045,2026-08-28,C007,Ishaan Das,Kolkata,East,Notebook Pack,Stationery,4,250,900.0,220.0
+ORD0051,2026-09-04,C004,Ananya Rao,Bengaluru,South,Keyboard,Electronics,4,1200,4320.0,720.0
+ORD0019,2026-09-13,C004,Ananya Rao,Bengaluru,South,Monitor,Electronics,3,14000,42000.0,7800.0
+ORD0028,2026-09-14,C003,Rohan Patel,Mumbai,West,Water Bottle,Accessories,1,500,475.0,105.0
+ORD0056,2026-09-15,C001,Aarav Sharma,Chennai,South,Laptop,Electronics,5,55000,247500.0,17500.0
+ORD0041,2026-09-21,C002,Meera Iyer,Coimbatore,South,Laptop,Electronics,3,55000,165000.0,27000.0
+ORD0025,2026-09-28,C002,Meera Iyer,Coimbatore,South,Pen Set,Stationery,4,150,540.0,120.0
+ORD0034,2026-09-30,C002,Meera Iyer,Coimbatore,South,Headphones,Electronics,4,1800,7200.0,1800.0
+ORD0015,2026-10-01,C005,Kabir Singh,Delhi,North,Headphones,Electronics,5,1800,9000.0,2250.0
+ORD0026,2026-10-02,C005,Kabir Singh,Delhi,North,Backpack,Accessories,1,1600,1600.0,400.0
+ORD0047,2026-10-02,C002,Meera Iyer,Coimbatore,South,Office Chair,Furniture,2,6500,13000.0,2800.0
+ORD0084,2026-10-02,C002,Meera Iyer,Coimbatore,South,Desk,Furniture,3,9000,24300.0,2700.0
+ORD0036,2026-10-04,C009,Arjun Gupta,Pune,West,Monitor,Electronics,4,14000,56000.0,10400.0
+ORD0042,2026-10-04,C004,Ananya Rao,Bengaluru,South,Desk,Furniture,4,9000,36000.0,7200.0
+ORD0049,2026-10-09,C008,Sara Khan,Hyderabad,South,Office Chair,Furniture,1,6500,5850.0,750.0
+ORD0010,2026-10-10,C009,Arjun Gupta,Pune,West,Headphones,Electronics,4,1800,7200.0,1800.0
+ORD0068,2026-10-11,C003,Rohan Patel,Mumbai,West,Desk,Furniture,1,9000,9000.0,1800.0
+ORD0077,2026-10-14,C004,Ananya Rao,Bengaluru,South,Office Chair,Furniture,1,6500,6175.0,1075.0
+ORD0004,2026-10-15,C004,Ananya Rao,Bengaluru,South,Backpack,Accessories,5,1600,8000.0,2000.0
+ORD0033,2026-10-18,C005,Kabir Singh,Delhi,North,Office Chair,Furniture,1,6500,6500.0,1400.0
+ORD0021,2026-10-27,C004,Ananya Rao,Bengaluru,South,Backpack,Accessories,5,1600,7600.0,1600.0
+ORD0039,2026-10-29,C002,Meera Iyer,Coimbatore,South,Notebook Pack,Stationery,1,250,250.0,80.0
+ORD0002,2026-10-30,C003,Rohan Patel,Mumbai,West,Headphones,Electronics,5,1800,9000.0,2250.0
+ORD0024,2026-11-02,C002,Meera Iyer,Coimbatore,South,Keyboard,Electronics,2,1200,2160.0,360.0
+ORD0086,2026-11-02,C010,Nila Thomas,Jaipur,North,Desk,Furniture,1,9000,9000.0,1800.0
+ORD0031,2026-11-03,C003,Rohan Patel,Mumbai,West,Backpack,Accessories,5,1600,8000.0,2000.0
+ORD0087,2026-11-07,C007,Ishaan Das,Kolkata,East,Notebook Pack,Stationery,3,250,675.0,165.0
+ORD0099,2026-11-09,C001,Aarav Sharma,Chennai,South,Laptop,Electronics,2,55000,99000.0,7000.0
+ORD0066,2026-11-10,C003,Rohan Patel,Mumbai,West,Water Bottle,Accessories,5,500,2375.0,525.0
+ORD0059,2026-11-14,C002,Meera Iyer,Coimbatore,South,Monitor,Electronics,2,14000,28000.0,5200.0
+ORD0013,2026-11-22,C002,Meera Iyer,Coimbatore,South,Pen Set,Stationery,3,150,405.0,90.0
+ORD0029,2026-11-24,C003,Rohan Patel,Mumbai,West,Backpack,Accessories,1,1600,1520.0,320.0
