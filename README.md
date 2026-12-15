@@ -4,7 +4,9 @@
 
 ### Transforming Raw Business Data into Meaningful Insights
 
-\<img src="[https://img.shields.io/badge/Project-Data%20Analytics-blue?style=for-the-badge](https://img.shields.io/badge/Project-Data%20Analytics-blue?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Tool-Tableau%20Public-orange?style=for-the-badge](https://img.shields.io/badge/Tool-Tableau%20Public-orange?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/Project-Data%20Analytics-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Tool-Tableau%20Public-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
 
 **An interactive Business Intelligence Dashboard developed using Tableau Public to analyse sales performance, customer behaviour, product performance and regional trends.**
 
