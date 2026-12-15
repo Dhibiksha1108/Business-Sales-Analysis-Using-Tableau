@@ -124,11 +124,7 @@ Interested in Data Analytics, Business Intelligence and Data Visualization.
 
 ---
 
-\<div align="center">
 
 ### ⭐ If you find this project interesting, consider giving it a star!
 
 **Developed as part of the Codomax Data Analytics Internship – Week 4 Task.**
-
-\</div>
-
