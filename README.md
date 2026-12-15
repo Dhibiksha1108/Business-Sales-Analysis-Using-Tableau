@@ -22,6 +22,12 @@ An interactive dashboard was developed to help understand sales trends, identify
 
 The dashboard provides a clear visual representation of business performance and supports data-driven decision-making.
 
+## Live Interactive Dashboard
+
+Explore the interactive Business Sales Performance Dashboard created using Tableau Public.
+
+[View Live Dashboard](https://public.tableau.com/app/profile/dhibiksha.v.s/viz/Business_Sales_Performance_Dashboard/BusinessSalesPerformanceDashboard?publish=yes)
+
 ## 🎯 Project Objectives
 
 - Analyse overall business sales performance.
