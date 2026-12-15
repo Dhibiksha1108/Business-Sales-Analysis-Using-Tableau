@@ -1,5 +1,3 @@
-\<div align="center">
-
 # 📊 Business Sales Analysis Using Tableau
 
 ### Transforming Raw Business Data into Meaningful Insights
